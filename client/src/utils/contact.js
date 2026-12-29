@@ -1,6 +1,6 @@
-export const BUSINESS_PHONE = '+91 6207804906'
-export const BUSINESS_PHONE_LINK = 'tel:+916207804906'
-export const BUSINESS_WHATSAPP_LINK = 'https://wa.me/916207804906'
+export const BUSINESS_PHONE = '+91 8062180696'
+export const BUSINESS_PHONE_LINK = 'tel:+918062180696'
+export const BUSINESS_WHATSAPP_LINK = 'https://wa.me/918062180696'
 export const BUSINESS_EMAIL = 'detailingdaddy2021@gmail.com'
 export const BUSINESS_EMAIL_LINK = `mailto:${BUSINESS_EMAIL}`
 

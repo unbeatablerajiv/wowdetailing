@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react'
 import toast from 'react-hot-toast'
 import {
   CheckCircle, ChevronRight, ChevronLeft, Car, User,
-  Calendar, ClipboardList, Zap, ChevronDown,
+  Calendar, ClipboardList, ChevronDown,
 } from 'lucide-react'
 import indianCars from '../data/indianCars'
 import vehicleTypes from '../data/vehicleTypes.json'
@@ -44,11 +44,11 @@ const VEHICLE_SIZES = [
 ]
 
 const SERVICES = [
-  { id: 'bath',            label: 'Bath',                  price: 'From ₹250',    duration: '30–60 min', badge: null           },
-  { id: 'detailing_std',   label: 'Standard Detailing',    price: 'From ₹4,500',  duration: '3–5 hrs',   badge: null           },
-  { id: 'detailing_prem',  label: 'Premium Detailing',     price: 'From ₹7,500',  duration: '4–6 hrs',   badge: 'Flat 50% Off' },
-  { id: 'ceramic_coating', label: 'Ceramic Coating',       price: 'From ₹12,500', duration: '1 day',     badge: 'Flat 40% Off' },
-  { id: 'ppf',             label: 'Paint Protection Film', price: 'From ₹38,500', duration: '1–2 days',  badge: null           },
+  { id: 'bath', label: 'Bath', description: 'Hand wash, wheel cleaning and foam or silica finishing options.', duration: '30–60 min' },
+  { id: 'detailing_std', label: 'Standard Detailing', description: 'Interior and exterior cleaning, cabin care and glass finishing.', duration: '3–5 hrs' },
+  { id: 'detailing_prem', label: 'Premium Detailing', description: 'Deeper interior care, paint decontamination and finish refinement.', duration: '4–6 hrs' },
+  { id: 'ceramic_coating', label: 'Ceramic Coating', description: 'Prepared paintwork with a glossy, water-repellent coating.', duration: '1 day' },
+  { id: 'ppf', label: 'Paint Protection Film', description: 'Precisely fitted clear film to help protect against road wear.', duration: '1–2 days' },
 ]
 
 const TIME_SLOTS = [
@@ -471,15 +471,11 @@ export default function BookingForm() {
                   <div className="flex-1">
                     <div className="flex items-center gap-2 flex-wrap">
                       <span className="text-navy-800 font-semibold">{s.label}</span>
-                      {s.badge && (
-                        <span className="inline-flex items-center gap-1 bg-brand-500 text-white text-xs font-bold px-2 py-0.5 rounded-full">
-                          <Zap size={9} /> {s.badge}
-                        </span>
-                      )}
                     </div>
-                    <div className="text-gray-500 text-xs mt-1">{s.duration}</div>
+                    <p className="text-gray-600 text-sm leading-relaxed mt-2">{s.description}</p>
+                    <div className="text-gray-500 text-xs mt-2">Estimated time: {s.duration}</div>
                   </div>
-                  <span className="text-brand-500 font-bold text-sm shrink-0">{s.price}</span>
+
                 </div>
                 {form.serviceType === s.id && (
                   <div className="mt-3 flex items-center gap-1.5 text-brand-500 text-xs font-medium">
@@ -490,7 +486,7 @@ export default function BookingForm() {
             ))}
           </div>
           <p className="text-xs text-gray-400 mt-4">
-            Final price depends on your vehicle type and size. Our team will confirm the exact amount before your appointment.
+            Our team will confirm the treatment, timing and preparation your vehicle needs before your appointment.
           </p>
         </div>
       )}

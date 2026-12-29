@@ -4,7 +4,7 @@ import ReactMarkdown from 'react-markdown'
 import { CalendarPlus, ImagePlus, LoaderCircle, MessageCircle, Send, Sparkles, X } from 'lucide-react'
 
 const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/$/, '')
-const WHATSAPP_URL = 'https://wa.me/916207804906'
+const WHATSAPP_URL = 'https://wa.me/918062180696'
 const CHAT_COOLDOWN_MS = 15_000
 const CHAT_COOLDOWN_KEY = 'wow-ai-chat-cooldown-until'
 const welcome = {

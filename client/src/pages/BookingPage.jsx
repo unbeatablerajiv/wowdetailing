@@ -19,7 +19,7 @@ export default function BookingPage() {
         </div>
 
         <p className="text-center text-gray-500 text-xs mt-6">
-          Prefer to call? <a href="tel:+916207804906" className="text-brand-500 hover:underline">+91 6207804906</a> — Mon–Sun 9am–8pm
+          Prefer to call? <a href="tel:+918062180696" className="text-brand-500 hover:underline">+91 8062180696</a> — Mon–Sun 9am–8pm
         </p>
       </div>
     </div>
